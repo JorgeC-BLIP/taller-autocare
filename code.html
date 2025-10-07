@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f66bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .bg-hero {
+        background-image: linear-gradient(rgba(16, 25, 34, 0.6), rgba(16, 25, 34, 0.6)),
+          url("https://lh3.googleusercontent.com/aida-public/AB6AXuDsMHEc4-edUzv7jyWmzeG11PN-dLDdZQYFMes4kGg5_CTcoZ8oOG_ldY6rrZOWjQpjcV9KsM68BDRD5ovzuEbtj4MvALYb7dvr3XyYAQN3qPIggeDIJammCY0C36KeaXYOqdglG_dFCQbLbZnRVtJJa_95MgvkhoYvOwQ2YiMbxYQyNWfrjuprRPp1d0_07ZPcQ9W3Qo5CXWKHqm2EF9Cke8p6lx_Nizi36c_8Tdc3FUsosa6roRLCORGkL9YteE_lN4tnh-axCVGz");
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-gray-200/50 dark:border-gray-700/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4 md:px-8 lg:px-16 py-4">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-primary" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.15 14.15L12 15.3l-3.15 0.85-0.9-3.15 2.3-1.65-0.15-3.3h3.8l-0.15 3.3 2.3 1.65-0.9 3.15zM8.5 12.5l-1.5 1V15h2l1-3.5L8.5 12.5z m7 0L14.5 9l-1 3.5 2.5-1H15.5v-1.5zM12 8.5c-0.83 0-1.5-0.67-1.5-1.5S11.17 5.5 12 5.5s1.5 0.67 1.5 1.5S12.83 8.5 12 8.5z"></path>
+</svg>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white">AutoCare</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Inicio</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Servicios</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Sobre Nosotros</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Contacto</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-md transition-transform hover:scale-105">
+            Agendar Cita
+          </button>
+<button class="md:hidden p-2 rounded-lg bg-gray-200/50 dark:bg-gray-700/50">
+<svg class="w-6 h-6 text-gray-800 dark:text-gray-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<section class="bg-hero bg-cover bg-center py-24 sm:py-32 md:py-40">
+<div class="container mx-auto px-4 text-center">
+<h1 class="text-4xl md:text-6xl font-bold tracking-tighter text-white drop-shadow-lg">
+              Servicios Automotrices Integrales
+            </h1>
+<p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-gray-200 drop-shadow-md">
+              Expertos en Mantenimiento y Reparación Vehicular
+            </p>
+<button class="mt-8 flex mx-auto items-center justify-center rounded-lg bg-primary px-6 py-3 text-base font-bold text-white shadow-lg transition-transform hover:scale-105">
+              Agendar Cita
+            </button>
+</div>
+</section>
+<section class="py-16 sm:py-24">
+<div class="container mx-auto px-4">
+<div class="text-center">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
+                Nuestros Servicios
+              </h2>
+<p class="mt-3 text-lg text-gray-600 dark:text-gray-400">
+                Calidad y confianza para el cuidado de tu vehículo.
+              </p>
+</div>
+<div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col overflow-hidden rounded-lg bg-white dark:bg-gray-800/50 shadow-md transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBARTjVvWQZcJal0weuJVb9jl3wNJjK_4P_izY9saKAOL3a2u-Q2S-MKiSF5kb4YQCkFkxivMxaXaQv7oOh-JaA8tyros65rQ3hDDw4bbm0XAjhMAC7LcPF9mrPDtoJUvSf3XhKgA1Sb9oFmiuatxovXcMREYBwwF_CW7riu2-pdtst-PEdH0uw-YtsQVdfkAYgfnMsaDOArEI7s9ReTw7Wa4PAnDvwmzk5vAmt4vM1n_kutyq2HlOSTwgvP4l7R2UCXq5zEpdLqmep");'></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Cambio de Aceite</h3>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                    Mantenimiento esencial para el motor.
+                  </p>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-lg bg-white dark:bg-gray-800/50 shadow-md transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJ8OBXTJi9g3ne6dgU5qUYcom1GccbUOh-WmLVSj4WaQVq8N06tDhNO5UJKnyUJQMrm4VUfh4gNuTWuWZ0ifK-ywKTm2EUrdD3aRoqlWSv5qwQlvDZwknU8sDxKXqoSBeeFpOqvgIq5Vbi3BjatOkkZ-447wCM4_320lLBLjaRAzMFV5xscpCH2314ktc-Q3rGgFnm10cwpjNYuWghaRxJEn5dmPbCy7hUal0zKJXau2InPpMByrP_BaS0CtOQjI4zzexXehFISJ_-");'></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Frenos</h3>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                    Revisión y reemplazo de componentes de frenado.
+                  </p>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-lg bg-white dark:bg-gray-800/50 shadow-md transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7GdevZHpSWOR5mirDWEAZgmwL5SQoLg7S411-rABibZvMUfvIA6xG5kg5g3ce5k7csXS7f9s9FHb_RM0nX9oqh1JsRWsPib-oDjtCOkAQepXZPYGNX5iDVNcdsTrrKkBF7P-DJ3TgTdiiaEHa-c-n00hYJTRssqv4BwSYxzsprwznaqpn1vIRZmypP3z5D6sH7EIFq9grBI2Ht_n4ubZSpa1VMdye3BMtMRmbYcsX707Nk96PTReeiYDCmnndsHJPXm52ZgvYIyUk");'></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Afinación</h3>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                    Ajuste del motor para un rendimiento óptimo.
+                  </p>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-lg bg-white dark:bg-gray-800/50 shadow-md transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLJ4tXcnu7pDq2KR9N2tuUYpzZb6kL3t6CY9F4irbFxj2c0SJamXd5rqtMrDRl--HbML2liOnt1L8ALdYrqHlrkHiy6LMo0Ee92Oj3ZGPuaOJL7MY4RZCQNynwEiyTzgsKGvqAKVaeyNuaqmCgPzBKK8PVs7NRI50Y3zcGLWteQ8HUq8fPeBmnFIjIEQVAsDuGCaTPfkx3CK8J7S5pugJxIWdJ3WptIt4e36lyK9YGhH9qzfpFlhHFTFU7y_jDqWbJnY6t4eWTKWBq");'></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Diagnóstico Electrónico</h3>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                    Análisis de sistemas electrónicos.
+                  </p>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-lg bg-white dark:bg-gray-800/50 shadow-md transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAyiriK10VNFRiY3-zYYKFXv7VaNoabpzPobyy8FFTohYZc6MnqdFTlB8I89LclezRLHFJhXyQn1MNBjvoAzdOwPnnH2SUzjBSjIFUc7ZY_oHSvWnH__6IIRrZe773JyaC6TjUilWrbewEa8V01X3RkW7qdEc0LOxVJjrrdyNCuF_w63qT3IU8NYga_LKYzpIALotA11Z1mj-J7zGm_M9zsPieOMmkWa3MhapWGQymkZhpugyLBtKAb-0A49-KLGNBjojOQP6U2LX8H");'></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Suspensión</h3>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                    Reparación y ajuste de la suspensión.
+                  </p>
+</div>
+</div>
+<div class="flex flex-col overflow-hidden rounded-lg bg-white dark:bg-gray-800/50 shadow-md transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBn-6UXf968NY5JlmC9aV55GXGfZeAkm0ydaiF-XWAA2IJP1Dzb-DfO_F9zKpqUxikU4-qWJP_wnEHo1jz3MsIMoT7itNXzt0_KndxSSdMP3Nu3LCR7wWJuGDaaQLlC1ihtAGfZxcFwK3p-3PV0dG8GxMc6uyXbRIzmZ-QtDRqzQj4GluyfVv2Z68JZ5sjnIMfZJ1uGiB8RkmhbLZnXKHMXuI5BJn6FI0lYKpFhkftGBfelFM6wibDs-u36EiWNYmuydAWV0rVhxYbh");'></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Llantas</h3>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                    Venta e instalación de llantas.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-white dark:bg-gray-800/30 py-16 sm:py-24">
+<div class="container mx-auto px-4">
+<div class="text-center">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
+                Sobre Nosotros
+              </h2>
+</div>
+<div class="mt-8 max-w-3xl mx-auto text-center">
+<p class="text-base md:text-lg text-gray-600 dark:text-gray-400">
+                En AutoCare, contamos con más de 15 años de experiencia en el sector automotriz. Nuestro equipo de técnicos altamente calificados utiliza tecnología de punta para ofrecer servicios de calidad y garantizar la seguridad y el rendimiento de su vehículo.
+              </p>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-gray-200/50 dark:border-gray-700/50">
+<div class="container mx-auto px-4 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<div class="flex items-center gap-3 mb-4 md:mb-0">
+<svg class="h-7 w-7 text-primary" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.15 14.15L12 15.3l-3.15 0.85-0.9-3.15 2.3-1.65-0.15-3.3h3.8l-0.15 3.3 2.3 1.65-0.9 3.15zM8.5 12.5l-1.5 1V15h2l1-3.5L8.5 12.5z m7 0L14.5 9l-1 3.5 2.5-1H15.5v-1.5zM12 8.5c-0.83 0-1.5-0.67-1.5-1.5S11.17 5.5 12 5.5s1.5 0.67 1.5 1.5S12.83 8.5 12 8.5z"></path>
+</svg>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">AutoCare</h2>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">
+              © 2024 AutoCare. Todos los derechos reservados.
+            </p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
